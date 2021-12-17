@@ -1,14 +1,14 @@
 <!-- # Applications -->
 
-## ClassViewer
+## Class Viewer (abcView)
 
 ![Class Viewer](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/Images/DEVUNA_PROD_CLASSVIEWER_01.PNG)
 
-## KSS
+## KWIK Source Search (KSS)
 
 ![Source Search](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/Images/DEVUNA_PROD_KSS_01.PNG)
 
-## KssKeyGen
+## KWIK Key Generator (KssKeyGen)
 
 ![KSS Key Generator](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/Images/DEVUNA_PROD_KSS_KEY_01.PNG)
 
