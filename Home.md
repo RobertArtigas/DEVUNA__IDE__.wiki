@@ -1,6 +1,6 @@
 <!-- # Applications -->
 
-## ABC Class Viewer (abcView)
+## ABC Class Viewer (ABCView)
 
 ![Class Viewer](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/Images/DEVUNA_PROD_CLASSVIEWER_01.PNG)
 
