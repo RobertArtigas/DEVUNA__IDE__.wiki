@@ -29,3 +29,16 @@ How much more is there to live? -->
 [Wiki](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+In the name of the best within you, do not sacrifice your sense of life
+to an enemy that would claim your precious mind... Do not let your fire go out,
+spark by irreplaceable spark. Do not let the hero in your soul perish
+in lonely frustration for the life you deserve, but you have never been able to reach.
+... The World you desire can be won, it exists, it is real, it is posible,
+it is yours. <BR/>
+_- John Galt_
+
+
+##
