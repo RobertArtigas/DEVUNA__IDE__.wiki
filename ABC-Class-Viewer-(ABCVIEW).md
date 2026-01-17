@@ -14,7 +14,7 @@ I use this software in my personal Clarion development. This software gets upgra
 
 If there is something specific you want to add, you have the source, roll up your sleeves, and add the feature or additional function. **Your idea, your time and effort.**
 
-* Start up and debug
+* Start Up
 * CtrlShiftQ
 * CtrlShiftR
 *
