@@ -8,10 +8,14 @@ The original author did most of his Clarion class development with this tool. So
 
 The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It is also compiled with the **UDRA** (**U**ltimate **D**ebug **R**oberto **A**rtigas) tracing code templates. This allows users of the software, to make sure their environments are set up correctly and they can track down any possible incorrect functionality.
 
-I use this software on my daily development. So I upgrade it for my own personal use. You can download and use free of charge. **There is NO individual support.** If an error is found, and it is verified as an error, not incorrect usage, as time allows, it should be fixed. 
+I use this software in my personal development Clarion development. This software gets upgraded periodically for my own personal use. You can download and use this software free of charge. **There is NO individual support.** If an error is found, and it is verified as an error, not incorrect usage, as time allows, it should be fixed. No guarantees of any kind. You use, you accept and assume the risk.
 
-If there is something specific you want to add, you have the source, roll up your sleeves, and added the feature. Your idea, your time and effort.
+If there is something specific you want to add, you have the source, roll up your sleeves, and add the feature or additional function. **Your idea, your time and effort.**
 
+* Start up and debug
+* CtrlShiftQ
+* CtrlShiftR
+*
 
 ##
 
