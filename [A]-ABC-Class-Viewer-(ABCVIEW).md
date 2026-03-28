@@ -1,20 +1,20 @@
 ## What is it?
 
-The ABC Class Viewer is a Clarion utility that parses a Clarion for Windows version LibSrc directories and creates internal data **(CVIEW???.DAT)** version of Clarion Classes. It takes into consideration the Clarion environment settings and parses the **RED**irection file to get search paths to where your classes are located. 
+The ABC Class Viewer is a Clarion utility that parses a Clarion for Windows version LibSrc directory and creates an internal data **(CVIEW???.DAT)** version of Clarion classes. It takes into consideration the Clarion environment settings and parses the **RED**irection file to get search paths to where your classes are located. 
 
-When the original author retired, around CW10, Roberto Artigas y Soler decided to upgrade it for CW11, and CW11.1. Some time passed, and on 2006-01-17 he also finished the CW12 release version.
+When the original author retired, around CW10, Roberto Artigas y Soler decided to upgrade it for CW11 and CW11.1. Some time passed, and on 2006-01-17 he also finished the CW12 release version.
 
-The original author did most of his Clarion class development with this tool. So there are built in code editing features. There is color coding which you can select in the options. This allows tracking of the functionality associated with Clarion classes as you prefer.
+The original author did most of his Clarion class development with this tool. So there are built-in code editing features. There is color coding that you can select in the options. This allows tracking of the functionality associated with Clarion classes as you prefer.
 
-The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It is also compiled with the **UDRA** (**U**ltimate **D**ebug **R**oberto **A**rtigas) tracing code templates. This allows users of the software, to make sure their environments are set up correctly and they can track down any possible incorrect functionality.
+The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It is also compiled with the **[UDRA](https://github.com/RobertArtigas/UDRA/wiki)** (**U**ltimate **D**ebug **R**oberto **A**rtigas) tracing code templates. This allows users of the software to make sure their environments are set up correctly and they can track down any possible incorrect functionality.
 
 I use this software in my personal Clarion development. This software gets upgraded periodically for my own personal use. You can download and use this software free of charge. **There is NO individual support.** If an error is found, and it is verified as an error, not incorrect usage, as time allows, it should be fixed. 
 
 **No guarantees of any kind. _You use this software, you accept and assume the risk._**
 
-If there is something specific you want to add, you have the source, roll up your sleeves, and add the feature or additional function. **Your idea, your time and effort.**
+If there is something specific you want to add, you have the source; roll up your sleeves and add the feature or additional function. **Your idea, your time, and your effort.**
 
-* Start Up
+* Start-up
 * CtrlShiftQ
 * CtrlShiftR
 *
