@@ -5,25 +5,33 @@
 ## GLOBAL: Clarion Versions
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_01.png)
 
-##
+## Redirection 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_02.png)
-##
+
+## Module
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_03.png)
+
 <!-- 
 ##
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_04.png) 
 -->
-##
+
+## Structure
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_05.png)
-##
+
+## Call
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_06.png)
-##
+
+## Enum [Equates]
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_07.png)
-##
+
+## Equates []
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_08.png)
-##
+
+## Favorite
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_09.png)
-##
+
+## Note
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_10.png)
 
 ## Redirection File Parse - Queue 1
