@@ -9,8 +9,8 @@
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_02.png)
 ##
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_03.png)
-##
-![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_04.png)
+<!-- ##
+![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_04.png) -->
 ##
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_05.png)
 ##
@@ -48,10 +48,11 @@
 ##
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_47.png)
 
-
-## 51
+## Classes
+![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_04.png)
+## Properties
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_51.png)
-##
+## Methods
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_52.png)
 
 
