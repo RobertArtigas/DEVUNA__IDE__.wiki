@@ -28,7 +28,7 @@
 ## Equates []
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_08.png)
 
-## Favorite
+## Favorites
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_09.png)
 
 ## Note
@@ -66,33 +66,33 @@
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_52.png)
 
 
-## 61
+## File Name
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_61.png)
-##
+## Source Line
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_62.png)
-##
+## Line Comment
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_63.png)
-##
+## Do End
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_64.png)
-##
+## Class Hierarchy
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_65.png)
 
 
-## 71
+## Old Class
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_71.png)
-##
+## Old Property
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_72.png)
-##
+## Old Method
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_73.png)
 
 
-## 81
+## inc Template
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_81.png)
-##
+## clw Template
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_82.png)
-##
+## tpl Template
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_83.png)
-##
+## tpw Template
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftQ_84.png)
 
 
