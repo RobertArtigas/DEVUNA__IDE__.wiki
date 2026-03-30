@@ -28,6 +28,8 @@ These are all your active redirection file macros that allow you write shortcuts
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_03.png)
 
+![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/CLA12_IDE_OPT_VER_01.png)
+
 ## RED Posible Directories
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_04.png)
 
