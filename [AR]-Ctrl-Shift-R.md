@@ -1,7 +1,18 @@
+If your classes are not appearing in your Class Viewer, there are a couple of reasons: 
+1) your class search paths on the IDE are not quite right, and
+2) your **RED**irection file needs adjustment.
 
+In other words, your environment might not be set up correctly.
+
+The **Ctrl+Shift+R** hotkey activated from the main program window brings up the 
+redirection debug main window that allows you to check the redirection file
+to give you possible hints as to what might be incorrectly set up in your environment.
 
 ## Debug Redirection File Main
+This is what the redirection debug window that shows up when you press
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_00.png)
+
 ## Clear and Parse RED
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_01.png)
 ## Macro Single
