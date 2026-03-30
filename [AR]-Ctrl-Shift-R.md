@@ -14,13 +14,18 @@ This is what the redirection debug window that shows up when you press **Ctrl+Sh
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_00.png)
 
 ## Clear and Parse RED
+Press the **Clear All Queues** button and the **Parse RED** button.
+This gets all the research queues ready for your inspection.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_01.png)
 
 ## Macro Single
+These are all your active redirection file macros that allow you write shortcuts for your redirection files.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_02.png)
 
 ## Macro Multiple
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_03.png)
 
 ## RED Posible Directories
