@@ -25,8 +25,12 @@ These are all your active redirection file macros that allow you write shortcuts
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_02.png)
 
 ## Macro Multiple
+These search paths are defined in the screen capture below in the **IDE** options.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_03.png)
+
+###
+These are the paths that show up in the **Macro Multiple** above and where they are set up in the **IDE** options.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/CLA12_IDE_OPT_VER_01.png)
 
