@@ -41,6 +41,7 @@ These are the ABC class search paths that show up in the **Macro Multiple** abov
 ## RED Posible Directories
 When the redirection files paths get expanded from the RED file, this queue gives you
 all the possible combinations for paths that can exist.
+**Please note the group names.**
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_04.png)
 
