@@ -24,7 +24,7 @@ These are all your active redirection file macros that allow you write shortcuts
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_02.png)
 
-## Macro Multiple
+## Macro Multiple (Search Paths)
 These search paths are defined in the screen capture below in the **IDE** options.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_03.png)
@@ -35,15 +35,25 @@ These are the paths that show up in the **Macro Multiple** above and where they 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/CLA12_IDE_OPT_VER_01.png)
 
 ## RED Posible Directories
+When the redirection files paths get expanded from the RED file, this queue gives you
+all the possible combinations for paths that can exist.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_04.png)
 
 ## RED Valid Directories
+However, all the possible search paths that can exist are not valid. 
+This queue list gives you only the search paths that exist and can be searched.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_05.png)
 
 ## Search Directories
+This gives you all the search paths available.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_06.png)
 
 ## Clarion Versions
+This shows you the Clarion versions that are installed.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_07.png)
 
 ##
