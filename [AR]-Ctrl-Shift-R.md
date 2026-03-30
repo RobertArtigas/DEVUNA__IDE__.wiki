@@ -21,10 +21,10 @@ This gets all the research queues ready for your inspection.
 
 Please note on the DebugView++ the different sections of the redirection files shown by the GROUP
 designation shown above. These are **DEFAULT, COPY, DEBUG, RELEASE, and COMMON.**
-When you display the redirection queue, these group sections will show on those displays.
+When you display the redirection queue, these group names will show on those displays.
 
 ## Macro Single
-These are all your active redirection file macros that allow you write shortcuts for your redirection files.
+These are all your active redirection file macros that allow you to write shortcuts for your redirection files.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_02.png)
 
