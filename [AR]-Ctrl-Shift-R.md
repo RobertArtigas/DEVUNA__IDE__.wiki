@@ -9,7 +9,7 @@ redirection debug main window that allows you to check the redirection file
 to give you possible hints as to what might be incorrectly set up in your environment.
 
 ## Debug Redirection File Main
-This is what the redirection debug window that shows up when you press
+This is what the redirection debug window that shows up when you press **Ctrl+Shift+R**
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_CtrlShiftR_00.png)
 
