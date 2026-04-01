@@ -1,4 +1,10 @@
-The Class Viewer 
+
+The ABC Class Viewer contains a lot of internal queues for processing. 
+The **Ctrl+Shift+Q** hotkey on the primary screen allows you to inspect the internal queues. 
+
+Not all queues are used under all circumstances. 
+Which provides the reasoning why most of the queues showing in these screen captures are empty.
+
 
 
 ## Debug Internal Queues Main
