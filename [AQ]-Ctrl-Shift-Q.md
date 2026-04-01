@@ -6,7 +6,7 @@ Not all queues are used under all circumstances.
 Which provides the reasoning why most of the queues showing in these screen captures are empty.
 
 As the investigation of the functionality continues, the empty queues will fill with data
-and there will be additional documentation as to different screens.
+and there will be additional documentation as to the different screens.
 
 
 
