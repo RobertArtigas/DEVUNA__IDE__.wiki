@@ -5,6 +5,9 @@ The **Ctrl+Shift+Q** hotkey on the primary screen allows you to inspect the inte
 Not all queues are used under all circumstances. 
 Which provides the reasoning why most of the queues showing in these screen captures are empty.
 
+As the investigation of the functionality continues, the empty queues will fill with data
+and there will be additional documentation as to different screens.
+
 
 
 ## Debug Internal Queues Main
