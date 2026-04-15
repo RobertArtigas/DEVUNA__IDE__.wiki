@@ -115,3 +115,8 @@ and there will be additional documentation as to the different screens.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+If you want to find the secrets of the universe, think in terms of energy, frequency, and vibration. <br/>
+**- Nicola Tesla** <br/>
+
+##
