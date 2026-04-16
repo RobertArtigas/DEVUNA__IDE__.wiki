@@ -120,3 +120,8 @@ If you want to find the secrets of the universe, think in terms of energy, frequ
 **- Nicola Tesla** <br/>
 
 ##
+
+Your visions will become clear only when you can look into your own heart.
+Who looks outside, dreams; who looks inside, awakes. <br/>
+**- Carl Jung** <br/>
+
