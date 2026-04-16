@@ -125,3 +125,10 @@ Your visions will become clear only when you can look into your own heart. <br/>
 Who looks outside, dreams; who looks inside, awakens. <br/>
 **- Carl Jung** <br/>
 
+##
+
+What we observe is not nature itself, but
+nature exposed to our method of questioning. <br/>
+**- Werner Heisenberg** <br/>
+
+
