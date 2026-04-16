@@ -121,7 +121,7 @@ If you want to find the secrets of the universe, think in terms of energy, frequ
 
 ##
 
-Your visions will become clear only when you can look into your own heart.
-Who looks outside, dreams; who looks inside, awakes. <br/>
+Your visions will become clear only when you can look into your own heart. <br/>
+Who looks outside, dreams; who looks inside, awakens. <br/>
 **- Carl Jung** <br/>
 
