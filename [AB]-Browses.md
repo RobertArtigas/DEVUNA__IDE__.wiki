@@ -1,4 +1,5 @@
-## 
+These browsers are built into the application, and you can use them to look at the data.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_000.png)
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_001.png)
