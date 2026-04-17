@@ -20,3 +20,12 @@
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+That urgent invitation to complete one’s work is very much in my life. And it’s more urgent than the economic necessity. That the two coincide is just a coincidence. <br/>
+**- Leonard Cohen** <br/>
+ 
+##
+
+Find the real root cause or causes of a problem and do real root fixes. So then, when you fix it, you’re not just fixing it for one customer. You’re fixing it for every customer. <br/>
+**- Jeff Bezos** <br/>
+
