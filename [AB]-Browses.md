@@ -1,15 +1,16 @@
 These browsers are built into the application, and you can use them to look at the data.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_000.png)
-## 
+
+## Class
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_001.png)
-## 
+## Method
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_002.png)
-## 
+## Property
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_003.png)
-## 
+## Redirection
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_004.png)
-## 
+## Versions
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_BROWSE_005.png)
 
 
