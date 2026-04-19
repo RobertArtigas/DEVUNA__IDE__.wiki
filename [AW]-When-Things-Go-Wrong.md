@@ -21,6 +21,8 @@ gives you the directory where that specific class is located.
 
 The category selected (**__RYB__**) can be selected and is defined when you put the associated keywords 
 in the source class files.
+The !ABCInclude[(*)] and !Category(*) are the original keyword defines by the original author.
+The  
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
 
