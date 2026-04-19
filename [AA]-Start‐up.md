@@ -8,9 +8,15 @@ The below screenshot shows that I changed to Clarion version 11.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_002.png)
 ## 
+This image shows the selection dropdown for the categories selection.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_003.png)
+
+<!--
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_004.png)
+-->
+
 ## 
 There is a category that gets automatically set up for all ABC-compliant classes.
 If it contains **!ABCIncludeFile[(\*)]** in the source file, then it is defined as an ABC-compliant class.
