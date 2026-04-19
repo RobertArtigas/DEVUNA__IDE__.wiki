@@ -40,6 +40,9 @@ Again, hovering over a line gives you the location and name for the file that co
 
 ## 
 
+Here is the hovering again, showing the file name and location and the number of the source line.
+There is also a pointer to where the file name displays itself without the hovering with the cursor pointer.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_009.png)
 
 
