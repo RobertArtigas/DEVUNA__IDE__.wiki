@@ -8,6 +8,10 @@ and [CtrlShiftR](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAR%5D-Ct
 to help figure out what might not be correct. Normally, the latest version of the class kept and
 everything else is removed.
 
+This is where the Class viewer can be useful.
+Your duplicate classes can be found with locations so you can determine what you
+need to keep and what you need to delete.
+
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
 ## 
