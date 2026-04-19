@@ -1,10 +1,12 @@
 There are a few things that can go wrong.
 Your class location search parameters are not set up or not set up correctly or completely.
-You have the same class or older versions of a class in multiple locations.
+You have the same class or older versions of a class in multiple locations where you are searching.
 
 Where the environment is set up incorrectly, you can look at the IDE for these locations and 
 look into the built in debug areas [CtrlShiftQ](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAQ%5D-Ctrl-Shift-Q)
-and [CtrlShiftR]()
+and [CtrlShiftR](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAR%5D-Ctrl-Shift-R)
+to help figure out what might not be correct. Normally, the latest version of the class kept and
+everything else is removed.
 
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
