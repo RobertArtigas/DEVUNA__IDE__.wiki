@@ -13,9 +13,17 @@ Your duplicate classes can be found with locations so you can determine what you
 need to keep and what you need to delete.
 
 ## 
+
+Below is a sample of an older class and the same class in the directories searched for classes.
+
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
+
+<!--
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_007.png)
+-->
+
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_008.png)
 ## 
