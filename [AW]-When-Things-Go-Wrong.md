@@ -23,7 +23,7 @@ The category selected (**\_RYB\_**) can be selected and is defined when you put 
 in the source class files.
 The **!ABCInclude[(\*)]** was defined by Clarion to show ABC-compliant classes.
 The **!Category(\*)** is a keyword defined by the original author to be able to group categories of classes.
-The **!ClassIncludeFile[(\*)]** is defined as a new keyword reserved for a future use that is currently not defined.
+The **!ClassIncludeFile[(\*)]** is defined as a new keyword inferred for a future use that is currently not defined.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
 
