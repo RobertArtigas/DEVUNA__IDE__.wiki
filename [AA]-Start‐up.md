@@ -8,6 +8,9 @@
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_004.png)
 ## 
+There is a category that gets automatically set up for all ABC-compliant classes.
+If it contains **!ABCInclude[(\*)]** in the source file, then it is defined as an ABC-compliant class.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_005.png)
 
 ## 
