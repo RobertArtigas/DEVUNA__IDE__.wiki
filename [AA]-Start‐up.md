@@ -9,7 +9,7 @@
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_004.png)
 ## 
 There is a category that gets automatically set up for all ABC-compliant classes.
-If it contains **!ABCInclude[(\*)]** in the source file, then it is defined as an ABC-compliant class.
+If it contains **!ABCIncludeFile[(\*)]** in the source file, then it is defined as an ABC-compliant class.
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_005.png)
 
@@ -21,7 +21,7 @@ gives you the directory where that specific class is located.
 
 The category selected (**\_RYB\_**) can be selected and is defined when you put the associated keywords 
 in the source class files.
-The **!ABCInclude[(\*)]** was defined by Clarion to show ABC-compliant classes.
+The **!ABCIncludeFile[(\*)]** was defined by Clarion to show ABC-compliant classes.
 The **!Category(\*)** is a keyword defined by the original author to be able to group categories of classes.
 The **!ClassIncludeFile[(\*)]** is defined as a new keyword inferred for a future use that is currently not defined.
 
