@@ -24,6 +24,9 @@ The **!ClassIncludeFile[(\*)]** is defined as a new keyword inferred for a futur
 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
 ## 
+Hovering over the "All Classes" headers gives you options to restrict your category searches.
+Very useful when searching between ABC-compliant classes and non-ABC-compliant classes.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_007.png)
 ## 
 Again, hovering over a line gives you the location and name for the file that contains the source line.
