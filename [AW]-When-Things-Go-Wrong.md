@@ -3,12 +3,12 @@ Your class location search parameters are not set up or not set up correctly or 
 You have the same class or older versions of a class in multiple locations where you are searching.
 
 Where the environment is set up incorrectly, you can look at the IDE for these locations and 
-look into the built in debug areas [CtrlShiftQ](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAQ%5D-Ctrl-Shift-Q)
+look into the built-in debug areas [CtrlShiftQ](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAQ%5D-Ctrl-Shift-Q)
 and [CtrlShiftR](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAR%5D-Ctrl-Shift-R)
-to help figure out what might not be correct. Normally, the latest version of the class kept and
-everything else is removed.
+to help figure out what might not be correct. 
 
-This is where the Class viewer can be useful.
+Normally, the latest version of the class is kept, and everything else is removed.
+This is where the class viewer can be useful.
 Your duplicate classes can be found with locations so you can determine what you
 need to keep and what you need to delete.
 
