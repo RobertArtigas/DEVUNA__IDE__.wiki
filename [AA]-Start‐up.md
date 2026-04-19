@@ -1,3 +1,12 @@
+This set of screen captures shows the startup sequence and some of the features of the class viewer.
+The **UDRA** debug shows along with it to give context of what is going on when a click or option is selected.
+
+The debugger is built into the class viewer and is active since most of the functional failures 
+are related to improper setup or lack of clear understanding on how the options work.
+
+When I started to use this program since I needed some of the features to maintain the classes created for my use, this was my state.
+While the level of knowledge has improved, there is functionality that is still unknown and undiscovered.
+As I further use this program and discover useful features, I will document them as I get a chance.
 
 ## 
 Below shows that when I brought up the class viewer, the application was started on Clarion version 12.
