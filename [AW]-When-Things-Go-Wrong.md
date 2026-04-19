@@ -1,3 +1,9 @@
+There are a few things that can go wrong.
+Your class location search parameters are not set up or not set up correctly or completely.
+You have the same class or older versions of a class in multiple locations.
+
+Where the environment is set up incorrectly, you can look at the IDE for these locations and 
+look into the built in debug areas [
 
 ## 
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_006.png)
