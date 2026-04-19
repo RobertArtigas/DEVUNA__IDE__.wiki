@@ -33,8 +33,13 @@ The **!ClassIncludeFile[(\*)]** is defined as a new keyword reserved for a futur
 -->
 
 ## 
+
+Again, hovering over a line gives you the location and name for the file that contains the source line.
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_008.png)
+
 ## 
+
 ![A](https://github.com/RobertArtigas/DEVUNA__IDE__/blob/main/wiki/ClassViewer/ACV_A_009.png)
 
 
