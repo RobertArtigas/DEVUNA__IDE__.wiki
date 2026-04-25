@@ -69,3 +69,8 @@ There is also a pointer to where the file name displays itself without the hover
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Anyone may so arrange his affairs that his taxes shall be as low as possible; he is not bound to choose that pattern which will best pay the Treasury. There is not even a patriotic duty to increase one's taxes. Over and over again the courts have said that there is nothing sinister in so arranging one's affairs as to keep taxes as low as possible. Everyone does so, rich and poor; and all do right, for nobody owes any public duty to pay more than the law demands. <br/>
+**- Judge Learned Hand**<br/>
+**Chief Judge of the U.S. Court of Appeals for the Second Circuit** <br/>
+
