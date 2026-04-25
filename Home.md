@@ -34,7 +34,7 @@ How much more is there to live? -->
 ##
 
 In the name of the best within you, do not sacrifice your sense of life
-to an enemy that would claim your precious mind... <br/>
+to an enemy that would claim your precious mind ... <br/>
 Do not let your fire go out, spark by irreplaceable spark. Do not let the hero in your soul perish
 in lonely frustration for the life you deserve, but you have never been able to reach. <br/>
 ... The world you desire can be won; it exists, it is real, it is possible, and it is yours. <BR/>
