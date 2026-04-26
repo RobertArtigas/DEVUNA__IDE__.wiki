@@ -14,7 +14,7 @@ I use this software in my personal Clarion development. This software gets upgra
 
 If there is something specific you want to add, you have the source; roll up your sleeves and add the feature or additional function. **Your idea, your time, and your effort.**
 
-* [Start-up]()
+* [Start-up](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAA%5D-Start%E2%80%90up)
 * [Browses]()
 * [CtrlShiftQ]() - Debug internal queues
 * [CtrlShiftR]() - Debug redirection file queues
