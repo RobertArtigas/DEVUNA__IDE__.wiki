@@ -16,7 +16,7 @@ If there is something specific you want to add, you have the source; roll up you
 
 * [Start-up](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAA%5D-Start%E2%80%90up)
 * [Browses](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAB%5D-Browses)
-* [CtrlShiftQ]() - Debug internal queues
+* [CtrlShiftQ](https://github.com/RobertArtigas/DEVUNA__IDE__/wiki/%5BAQ%5D-Ctrl-Shift-Q) - Debug internal queues
 * [CtrlShiftR]() - Debug redirection file queues
 * [When things go wrong]()
 
