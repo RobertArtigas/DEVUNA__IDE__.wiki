@@ -10,7 +10,7 @@ The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It
 
 I use this software in my personal Clarion development. This software gets upgraded periodically for my own personal use. You can download and use this software free of charge. **There is NO individual support.** If an error is found, and it is verified as an error, not incorrect usage, as time allows, it should be fixed. 
 
-**No guarantees of any kind. _If you use this software, you accept and assume the risk. _**
+**No guarantees of any kind. _If you use this software, you accept and assume the risk._**
 
 If there is something specific you want to add, you have the source; roll up your sleeves and add the feature or additional function. **Your idea, your time, and your effort.**
 
