@@ -6,7 +6,7 @@ When the original author retired, around CW10, Roberto Artigas y Soler decided t
 
 The original author did most of his Clarion class development with this tool. So there are built-in code editing features. There is color coding that you can select in the options. This allows tracking of the functionality associated with Clarion classes as you prefer.
 
-The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It is also compiled with the **[UDRA](https://github.com/RobertArtigas/UDRA/wiki)** (**U**ltimate **D**ebug **R**oberto **A**rtigas) tracing code templates. This allows users of the software to make sure their environments are set up correctly and they can track down any possible incorrect functionality in your environment.
+The latest version of the Clarion ABC Class Viewer is compiled in debug mode. It is also compiled with the **[UDRA](https://github.com/RobertArtigas/UDRA/wiki)** (**U**ltimate **D**ebug **R**oberto **A**rtigas) tracing code templates. This allows users of the software to make sure their environments are set up correctly and they can track down any possible incorrect functionality in their environment.
 
 I use this software in my personal Clarion development. This software gets upgraded periodically for my own personal use. You can download and use this software free of charge. **There is NO individual support.** If an error is found, and it is verified as an error, not incorrect usage, as time allows, it should be fixed. You do have to communicate and send me an information email report about the possible error you have found and verified.
 
