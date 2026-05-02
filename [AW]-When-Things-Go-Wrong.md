@@ -54,3 +54,10 @@ There is also a pointer to where the file name displays itself without the hover
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+"Imagine that the option you’re currently leaning toward simply vanished as a feasible alternative. What else could you do?" <br/>
+ <br/>
+Why this question helps: A very common decision-making trap is “narrow framing,” which means we get stuck in one way of thinking about our dilemma or we fail to consider other options that are available to us. By forcing ourselves to generate a second alternative - we CANNOT do what we originally thought - we can often surface a new insight. <br/>
+**- Dan and Chip Heath** <br/>
+
+##
